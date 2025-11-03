@@ -1,0 +1,24 @@
+# venv / Python cache
+venv/
+.env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Jupyter / plots / temp outputs
+.ipynb_checkpoints/
+results/*.png
+*.DS_Store
+
+# OS / editor stuff
+Thumbs.db
+.vscode/
+.idea/
+
+# Data that shouldn't be huge; keep TSPLIB small instances only
+# If you add large files later, use Git LFS
+# *.csv
+# *.parquet
