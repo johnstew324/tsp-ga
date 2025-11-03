@@ -18,7 +18,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Data that shouldn't be huge; keep TSPLIB small instances only
-# If you add large files later, use Git LFS
-# *.csv
-# *.parquet
+#TSPLIB small instances only
+
