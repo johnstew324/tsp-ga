@@ -48,7 +48,7 @@ To find optimal configurations for each dataset, multiple runs were performed va
 
 ---
 
-## 📊 Results & Analysis
+## Results & Analysis
 * Datasets from [TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/tsp/)
 * Optimal Results from [TSPLIB] (http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/STSP.html)
 
