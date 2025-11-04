@@ -66,7 +66,7 @@ To find optimal configurations for each dataset, multiple runs were performed va
 ---
 
 
-## Run Programe
+## Run Programme
 **1. Clone the repository:** 
 ```bash
 git clone https://github.com/johnstew324/tsp-ga.git
